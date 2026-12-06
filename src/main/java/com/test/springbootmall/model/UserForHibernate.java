@@ -1,5 +1,7 @@
 package com.test.springbootmall.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 
 import javax.persistence.*;
 import java.util.Date;
@@ -38,6 +40,7 @@ public class UserForHibernate {
         this.userName = userName;
     }
 
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     public String getPassword() {
         return password;
     }

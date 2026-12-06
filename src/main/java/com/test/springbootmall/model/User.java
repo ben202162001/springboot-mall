@@ -1,4 +1,5 @@
 package com.test.springbootmall.model;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 
 import java.util.Date;
@@ -28,6 +29,7 @@ public class User {
         this.userName = userName;
     }
 
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     public String getPassword() {
         return password;
     }

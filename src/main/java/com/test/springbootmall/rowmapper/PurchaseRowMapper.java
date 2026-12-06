@@ -14,7 +14,7 @@ public class PurchaseRowMapper  implements RowMapper<Purchase> {
         purchase.setproduct_id(rs.getInt("product_id"));
         purchase.setQuantity(rs.getInt("quantity"));
         purchase.settotal_price(rs.getInt("total_price"));
-        purchase.setbuy_date(rs.getDate("buy_date"));
+        purchase.setbuy_date(rs.getTimestamp("buy_date"));
         purchase.setRemark(rs.getString("remark"));
         return purchase;
     }
